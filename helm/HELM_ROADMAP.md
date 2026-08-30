@@ -176,4 +176,4 @@ Natural language command bar. Triggers actions without leaving HELM:
 - [Executive Intelligence Engine Manual](../cic/manuals/executive_intelligence_engine.md)
 - [CIC System Overview](../cic/CIC_SYSTEM.md)
 - [RL System Overview](../rewrite/REWRITE_LABS_SYSTEM.md)
-- [Control Plane Dashboard](../../apps/control-plane/dashboard/)
+- `Control Plane Dashboard (dashboard)`

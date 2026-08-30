@@ -43,38 +43,28 @@ Node.js 24 enforcement framework for ensuring all workflows use latest versions.
 Step-by-step guides for pipeline execution, troubleshooting, and data management.
 
 ### Pipeline Control
-- **[Ops Console](manuals/ops_console.md)**: Interface guide for the Control Plane and Pipeline runs.
-- **[Replay Engine](manuals/replay_engine.md)**: Procedure for side-effect-free simulation of ingestion events.
-- **[Dry-Run Mode](manuals/dry_run.md)**: Safeguard mechanisms for verifying logic without Joplin writes.
+- **[[dashboard|Ops Console]]**: Interface guide for the Control Plane and Pipeline runs.
+- **[[replayHarness|Replay Engine]]**: Procedure for side-effect-free simulation of ingestion events.
+- **[[ingestion|Dry-Run Mode & Ingestion]]**: Safeguard mechanisms for verifying logic without remote writes.
 
 ### Data Processing
-- **[Task Extractor](manuals/task_extractor.md)**: NLP-driven extraction of action items from source memos.
-- **[Idea Clusterer](manuals/ideas_clusterer.md)**: Semantic grouping of conceptual fragments into Joplin hierarchies.
-- **[Daily Digest](manuals/daily_digest.md)**: Synthesis of processed events into summary notes.
+- **[[knowledge_distillation_engine|Task Extractor & Knowledge Distillation]]**: NLP-driven extraction of action items from source memos.
+- **[[executive_intelligence_engine|Executive Intelligence Engine]]**: Semantic grouping of conceptual fragments into hierarchies.
+- **[[daily_digest|Daily Digest]]**: Synthesis of processed events into summary notes.
 
 ### Observability
-- **[Metrics & Health](manuals/metrics_health.md)**: Interpretation of SLOs, latencies, and error budget burn rates.
-- **[Event Logging (Black Box)](manuals/event_logging.md)**: Audit trail specifications and log retrieval.
+- **[[dashboard|Metrics & Health]]**: Interpretation of SLOs, latencies, and error budget burn rates.
+- **[[event_logging|Event Logging (Black Box)]]**: Audit trail specifications and log retrieval.
 
 ---
 
 ## 🔗 Integrations
-- **[Dashboard Integration](CIC_Dashboard_Integration.md)**: Telemetry stream and MAS cognitive trace specifications.
-- **[Memos-Joplin Pipeline](manuals/memos_joplin.md)**: E2E flow from ephemeral capture to persistent record.
-
----
-
-## 🎨 Design & Standards
-Visual semantics, component hardening, and design tokenization.
-
-- **[Design System v1.1](CIC_DESIGN_SYSTEM_V1.1.md)**: Tokenized specification for industrial consistency.
-- **[Design Review Workflow](DESIGN_REVIEW_V1.1.md)**: Tiered enforcement process for design compliance.
-- **[Visual Index Template](VISUAL_INDEX_TEMPLATE.md)**: Standardized layout for artifact indices.
-- **[Migration Checklist](MIGRATION_V1.1_CHECKLIST.md)**: Tracking progress for v1.1 system-wide rollout.
+- **[[dashboard|Dashboard Integration]]**: Telemetry stream and MAS cognitive trace specifications.
+- **[[memos_joplin|Memos-Joplin Pipeline]]**: E2E flow from ephemeral capture to persistent record.
 
 ---
 
 ## 📜 Legal & Compliance
-- **[Release Automation](manuals/release-automation.md)**: Documentation and artifact synchronization protocols.
+- **[[docs-sync-release|Release Automation]]**: Documentation and artifact synchronization protocols.
 
 

@@ -245,7 +245,7 @@ Status: **Backlog**
 
 ## 7. Execution Order
 
-For the full dependency-ordered sequence linking Rewrite Labs and CIC features, please refer to the **Unified Execution Plan & Dependency Matrix** at the end of the [CIC Master Roadmap](file:///c:/dev/rewrite-mcp/docs/cic/CIC_MASTER_ROADMAP.md).
+For the full dependency-ordered sequence linking Rewrite Labs and CIC features, please refer to the **Unified Execution Plan & Dependency Matrix** at the end of the [[CIC_MASTER_ROADMAP|CIC Master Roadmap]].
 
 ---
 
