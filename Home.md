@@ -1,45 +1,35 @@
-# Rewrite Labs + CIC Infrastructure
+# Rewrite-MCP Engineering & Governance Wiki
 
-Unified, deterministic multi-agent build orchestration and Node.js sealed build environment.
+Welcome to the canonical engineering, architecture, and operational wiki for **Rewrite-MCP**.
 
-## Quick Links
-
-- **[Phase 0.7 — Unified Build](docs/cic/phase-0-7-unified-build.md):** Multi-agent orchestration (CIC + Labs + Nemotron/NIM)
-- **[Phase 0.9 — TheFoundry](thefoundry/README.md):** Deterministic Node.js build environment
-- **[Phase 0.7 Build System](build-system/README.md):** Dockerfiles, schemas, policies, routing
-
-## Architecture
-
-```
-[Code] 
-  → Phase 0.7 (7-agent DAG)
-    → Phase 0.9 (Node sealed builds)
-      → Phase 24 (Governance + lineage)
-        → Production Registry
-```
-
-## Getting Started
-
-**Build all Phase 0.7 agents:**
-```bash
-bash build-system/examples/build-all-agents.sh
-```
-
-**Build with TheFoundry (Phase 0.9):**
-```bash
-docker build -f thefoundry/images/node-build/Dockerfile -t thefoundry:build .
-docker run --rm -v $(pwd):/app thefoundry:build
-```
-
-## Status
-
-- ✅ Phase 0.7: Unified CIC + Rewrite Labs build system (8 Dockerfiles, schemas, policies)
-- ✅ Phase 0.9: TheFoundry deterministic Node.js environment
-- ✅ Master roadmap updated
-- ✅ Ready for Phase 24 governance integration
-
-See `/docs/cic/CIC_MASTER_ROADMAP.md` for full roadmap.
-
+Rewrite-MCP is the central Model Context Protocol (MCP) and agentic orchestration substrate for the Cast Iron Charlie (CIC) and Rewrite Labs ecosystem. It powers AI runtime contracts, tiered memory systems (MemoryAPI / MemoryStore), federated governance, and autonomous skill pipelines.
 
 ---
-*Last Synchronized: 2026-08-30T03:14:09.778Z • Fleet Reconciler*
+
+## 🧭 Navigation & Knowledge Base Index
+
+### 📐 Architecture & Master Specs
+* [[CIC_MASTER_SPEC]] — System architecture, core contracts, and subsystem topologies.
+* [[CIC_AI_RUNTIME_CONTRACT]] — Autonomous AI runtime boundaries, invocation rules, and schema contracts.
+* [[CLAUDE_ANTIGRAVITY_FEDERATION_PROTOCOL]] — Multi-agent cross-CLI federation and synchronization protocol.
+* [[CIC_DOCS_INDEX]] — Master index of all architectural and implementation documentation.
+
+### 🧠 Memory & Storage Substrates
+* [[MEMORY_INTEGRATION_GUIDE]] — Integration patterns for MemoryAPI, MemoryHarvester, and MemorySynthesizer.
+* [[PHASE_23.2_MEMORYSTORE_IMPLEMENTATION_PLAN]] — Tier-2 memory persistence, vector retrieval, and TTL decay logic.
+* [[VaultServer.ts]] — Secure local credential and evidence vault server.
+
+### ⚖️ Governance & Policy Rails
+* [[APPROVAL_INFRASTRUCTURE]] — Tier-1/2/3 human-in-the-loop approval gates and council voting.
+* [[GH_ACTIONS_COMPLIANCE_GUIDE]] — Server-side CI enforcement and GitHub Actions compliance.
+* [[UnifiedGovernanceAPI.ts]] — Programmatic governance inspection and compliance verification API.
+
+### ⚡ Skills, Optimization & Toolforge
+* [[CIC_SKILLOPT_SYSTEM]] — Skill optimization framework, benchmarks, and latency profiling.
+* [[SKILLOPT_VALIDATOR_SPEC]] — Automated validation rules for toolforge skill packages.
+* [[SKILL_SESSION_WRAP]] — Standardized session wrap, metrics collection, and retrospective logging.
+
+### 🗺️ Roadmaps & Release Packages
+* [[REWRITE_LABS_ROADMAP]] — Multi-phase strategic engineering and capability roadmap.
+* [[CIC_AI_RUNTIME_v1.2.0_RELEASE_NOTES]] — Runtime v1.2.0 release specifications and breaking changes.
+* [[HELM_ROADMAP]] — Helm chart deployment and container orchestration milestones.
