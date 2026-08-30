@@ -1,0 +1,21 @@
+### rewrite-mcp Wiki
+- [[Home]]
+
+#### Navigation
+- [[APPROVAL_INFRASTRUCTURE]]
+- [[CYBERSECURITY_SKILLS_FILE_TREE_SPEC]]
+- [[GAP-002_Narrative_Gap_Report]]
+- [[GAP-003_Narrative_Gap_Report]]
+- [[GAP-004_Narrative_Gap_Report]]
+- [[GAP-005_Narrative_Gap_Report]]
+- [[GAP-006_Narrative_Gap_Report]]
+- [[GAP-007_Narrative_Gap_Report]]
+- [[GAP-008_Narrative_Gap_Report]]
+- [[index]]
+- [[npm-scripts]]
+- [[phase-4-4-implementation-guide]]
+- [[phase-4-4-repomix-bridge-design]]
+- [[PHASE_4_4_IMPLEMENTATION_ARTIFACTS]]
+- [[rewrite-labs-repomix-harvester-integration]]
+- [[SKILL_SESSION_WRAP]]
+- [[versioning]]
