@@ -2,8 +2,12 @@
 title: CIC SkillOpt System
 version: 0.1.0
 date: 2026-05-30
-owner: Rewrite Labs / CIC
-status: stage-2-integration
+team: Rewrite Labs / CIC
+rollout-stage: stage-2-integration
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: rewrite-docs
 ---
 
 # Purpose

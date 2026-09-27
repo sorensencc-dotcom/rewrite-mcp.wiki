@@ -2,12 +2,16 @@
 title: "SkillOpt Validator Specification"
 version: "1.0.0"
 date: "2026-05-30"
-status: "operational"
+operational-status: "operational"
+status: active
 audience: "CIC engineering team"
 references:
   - "CLAUDE_ANTIGRAVITY_FEDERATION_PROTOCOL.md (v1.0.0)"
   - "CIC_SYSTEM.md (v3.1.0+)"
   - "CIC_MASTER_ROADMAP.md (v2.5.1+)"
+owner: chris
+last-reviewed: 2026-09-27
+brand: rewrite-docs
 ---
 
 # SkillOpt Validator Specification

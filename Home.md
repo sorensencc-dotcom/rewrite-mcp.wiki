@@ -1,3 +1,11 @@
+<!--
+title: "Rewrite-MCP Engineering & Governance Wiki"
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: rewrite-docs
+-->
+
 # Rewrite-MCP Engineering & Governance Wiki
 
 Welcome to the canonical engineering, architecture, and operational wiki for **Rewrite-MCP**.

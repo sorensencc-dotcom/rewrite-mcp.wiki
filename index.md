@@ -1,3 +1,11 @@
+<!--
+title: "Offline-First AI Routing & Drift Control System"
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: rewrite-docs
+-->
+
 # Offline-First AI Routing & Drift Control System
 
 Welcome to the internal engineering manual for the **Offline-First AI Routing & Drift Control System**. This site contains the comprehensive specification, architecture designs, and operation manuals for the MAAL (Multi-Agent Adaptive Layer) routing and CIC (Conversational Intelligence Core) drift feedback control loop.

@@ -1,3 +1,11 @@
+<!--
+title: "Session Wrap Skill (Phase 47.1)"
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: rewrite-docs
+-->
+
 # Session Wrap Skill (Phase 47.1)
 
 Automate session wrap-up tasks: update documentation, commit changes, provide summary and next steps.

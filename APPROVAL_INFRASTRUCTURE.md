@@ -1,3 +1,11 @@
+<!--
+title: "Approval Infrastructure & Records"
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: rewrite-docs
+-->
+
 # Approval Infrastructure & Records
 
 **Last Updated:** 2026-06-06  

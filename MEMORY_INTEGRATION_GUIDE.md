@@ -1,7 +1,11 @@
 ---
+status: active
 title: Memory Layer Integration Guide
 version: 1.0.0
 date: 2026-06-07
+owner: chris
+last-reviewed: 2026-09-27
+brand: rewrite-docs
 ---
 
 # Memory Layer Integration Guide

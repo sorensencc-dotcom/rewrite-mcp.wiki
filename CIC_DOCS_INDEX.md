@@ -1,3 +1,11 @@
+<!--
+title: "CIC Documents Index"
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: rewrite-docs
+-->
+
 # CIC Documents Index
 
 > **Operational Status:** Production  

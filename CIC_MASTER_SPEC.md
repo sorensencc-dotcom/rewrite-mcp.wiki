@@ -1,7 +1,11 @@
 ---
+status: active
 title: CIC Master Spec
 version: 1.1.0
 date: 2026-05-20
+owner: chris
+last-reviewed: 2026-09-27
+brand: rewrite-docs
 ---
 
 # CIC Master Spec

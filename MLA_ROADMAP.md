@@ -1,3 +1,11 @@
+<!--
+title: "Phase 23 — CIC Memory Layer & Long‑Horizon Autonomy (MLA)"
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: rewrite-docs
+-->
+
 # Phase 23 — CIC Memory Layer & Long‑Horizon Autonomy (MLA)
 
 **Objective:** Give CIC a durable, queryable, self‑evolving memory substrate so agents can reason over historical deltas, long‑term patterns, doctrine evolution, and cross‑phase dependencies. This is the foundation for CIC becoming a *continuously learning system* rather than a stateless executor.

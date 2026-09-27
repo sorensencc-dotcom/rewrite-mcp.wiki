@@ -1,7 +1,11 @@
 ---
+status: active
 title: GitHub Actions Node.js 24 Compliance Guide
 version: 1.0.0
 date: 2026-06-03
+owner: chris
+last-reviewed: 2026-09-27
+brand: rewrite-docs
 ---
 
 # GitHub Actions Node.js 24 Compliance Guide

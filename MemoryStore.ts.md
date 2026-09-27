@@ -6,6 +6,9 @@ sourceRepository: rewrite-mcp
 sourceFile: src/memory/MemoryStore.ts
 sha256: 8fddc6de08e1f7c7ddb92ed3c5e7047070676d2c8f5365f47af107adcf1bf259
 lastCommit: 2026-06-07T18:33:28-04:00
+owner: chris
+last-reviewed: 2026-09-27
+brand: rewrite-docs
 ---
 
 # MemoryStore.ts

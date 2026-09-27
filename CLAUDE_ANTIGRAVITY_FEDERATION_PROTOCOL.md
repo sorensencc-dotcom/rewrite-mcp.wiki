@@ -1,3 +1,11 @@
+<!--
+title: "CLAUDE-ANTIGRAVITY FEDERATION PROTOCOL"
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: rewrite-docs
+-->
+
 # CLAUDE-ANTIGRAVITY FEDERATION PROTOCOL
 **v1.0.0 — Operator-Grade Agent Collaboration & Integration**
 

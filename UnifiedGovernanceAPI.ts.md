@@ -6,6 +6,9 @@ sourceRepository: rewrite-mcp
 sourceFile: src/api/UnifiedGovernanceAPI.ts
 sha256: 470cbb36bb594a395183a79930c36b6a5a56469e03b7b51aade118025de5daa8
 lastCommit: 2026-06-14T10:22:42-04:00
+owner: chris
+last-reviewed: 2026-09-27
+brand: rewrite-docs
 ---
 
 # UnifiedGovernanceAPI.ts

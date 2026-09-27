@@ -1,3 +1,11 @@
+<!--
+title: "HELM — Daily Operator OS"
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: rewrite-docs
+-->
+
 # HELM — Daily Operator OS
 ## Roadmap & Vision Document
 **Status:** Pre-Alpha — Concept Phase  

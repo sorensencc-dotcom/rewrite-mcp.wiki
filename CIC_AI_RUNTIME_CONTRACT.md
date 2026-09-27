@@ -1,3 +1,11 @@
+<!--
+title: "CICAIRUNTIMECONTRACT.md"
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: rewrite-docs
+-->
+
 # **CIC_AI_RUNTIME_CONTRACT.md**
 
 **Cast Iron Charlie — Multi‑Agent Runtime Contract**
